@@ -23,12 +23,11 @@ $perguntas = [
         <div class="cartao-cabecalho">
             <h3>Perguntas frequentes</h3>
         </div>
-        <label class="entrada-com-icone">
+        <label class="entrada-com-icone" style="margin-bottom: 24px;">
             <span class="visualmente-oculto">Buscar nas perguntas</span>
             <svg class="icone" aria-hidden="true"><use href="#i-busca"/></svg>
             <input class="entrada" type="search" id="busca-ajuda" placeholder="Buscar nas perguntas" autocomplete="off">
         </label>
-        
         <div class="perguntas" id="lista-perguntas">
             <?php foreach ($perguntas as [$pergunta, $resposta]): ?>
                 <details class="pergunta">

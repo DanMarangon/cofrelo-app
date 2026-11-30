@@ -35,9 +35,9 @@ final class ExportacaoCsvTest extends TestCase
     }
 
     public function testCasosDeBordaDePrefixoENumeroDecimal(): void
-{
+    {
     self::assertSame(' =SUM(A1)', Relatorio::celulaSegura(' =SUM(A1)'));
     self::assertSame("'\r=CMD()", Relatorio::celulaSegura("\r=CMD()"));
-    self::assertSame("'-10,5", Relatorio::celulaSegura('-10,5'));
-}
+    self::assertSame('-10,5', Relatorio::celulaSegura('-10,5'));
+    }
 }

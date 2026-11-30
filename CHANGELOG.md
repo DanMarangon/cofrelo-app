@@ -4,6 +4,12 @@ Todas as mudanças importantes do Cofrelo ficam registradas aqui. O formato segu
 
 Cada versão tem uma tag `vX.Y.Z` na `main`, uma release no GitHub e a imagem `ghcr.io/danmarangon/cofrelo-app:X.Y.Z`.
 
+## [1.1.3] - 2026-11-30
+
+### Adicionado
+
+- `LEIA-ME.md` nas pastas principais (`src`, `public/assets/js`, `views` e `tests`), explicando o papel de cada subpasta, e o guia do código apontando para eles.
+
 ## [1.1.2] - 2026-11-27
 
 ### Alterado

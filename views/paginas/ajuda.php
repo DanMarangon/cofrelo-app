@@ -28,7 +28,8 @@ $perguntas = [
             <svg class="icone" aria-hidden="true"><use href="#i-busca"/></svg>
             <input class="entrada" type="search" id="busca-ajuda" placeholder="Buscar nas perguntas" autocomplete="off">
         </label>
-        <div class="perguntas" id="lista-perguntas" style="margin-top: 24px !important; padding-top: 0 !important;">
+        <div aria-hidden="true" style="height: 20px;"></div>
+        <div class="perguntas" id="lista-perguntas">
             <?php foreach ($perguntas as [$pergunta, $resposta]): ?>
                 <details class="pergunta">
                     <summary><?= e($pergunta) ?><svg class="icone" aria-hidden="true"><use href="#i-chevron"/></svg></summary>

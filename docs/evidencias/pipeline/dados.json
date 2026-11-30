@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-11-27T13:21:47+00:00",
+  "coletado_em": "2026-11-30T23:55:16+00:00",
   "repositorio": "DanMarangon/cofrelo-app",
   "branches": [
     "dependabot/github_actions/develop/actions/cache-6.1.0",
@@ -7,6 +7,7 @@
     "dependabot/github_actions/develop/mikepenz/action-junit-report-6.7.1",
     "develop",
     "docs/entregas",
+    "docs/leia-me-das-pastas",
     "docs/readme",
     "feature/api-rest",
     "feature/banco-de-dados",
@@ -17,19 +18,32 @@
     "feature/nucleo",
     "feature/observabilidade",
     "feature/previsao-das-metas",
+    "hot-fix/mostrar-senha-cadastro",
+    "hotfix/frontend",
+    "hotfix/texto-assinatura",
+    "hotfix/texto-excluir-conta",
     "main",
+    "refactor/codigo-mais-simples",
     "release/1.0.0",
     "release/1.1.0",
-    "release/1.1.1"
+    "release/1.1.1",
+    "release/1.1.2",
+    "release/1.1.3",
+    "style/ajuste-espaco-ajuda",
+    "style/espacamento-busca-ajuda",
+    "style/remove-contador-ajuda",
+    "test/csv-edge-case"
   ],
   "tags": [
+    "v1.1.3",
+    "v1.1.2",
     "v1.1.1",
     "v1.1.0",
     "v1.0.0"
   ],
   "commits": {
-    "origin/main": 46,
-    "origin/develop": 44
+    "origin/main": 72,
+    "origin/develop": 53
   },
   "prs": [
     {
@@ -251,75 +265,164 @@
       "title": "Leva a versão 1.1.1 de volta para a develop",
       "url": "https://github.com/DanMarangon/cofrelo-app/pull/20",
       "autor": "DanMarangon"
+    },
+    {
+      "baseRefName": "develop",
+      "createdAt": "2026-11-27T13:22:35Z",
+      "headRefName": "refactor/codigo-mais-simples",
+      "mergedAt": "2026-11-27T13:26:26Z",
+      "number": 21,
+      "state": "MERGED",
+      "title": "Código mais simples, guia do código e documento das tecnologias",
+      "url": "https://github.com/DanMarangon/cofrelo-app/pull/21",
+      "autor": "DanMarangon"
+    },
+    {
+      "baseRefName": "main",
+      "createdAt": "2026-11-27T13:26:32Z",
+      "headRefName": "release/1.1.2",
+      "mergedAt": "2026-11-27T13:30:33Z",
+      "number": 22,
+      "state": "MERGED",
+      "title": "Versão 1.1.2",
+      "url": "https://github.com/DanMarangon/cofrelo-app/pull/22",
+      "autor": "DanMarangon"
+    },
+    {
+      "baseRefName": "develop",
+      "createdAt": "2026-11-27T13:30:39Z",
+      "headRefName": "release/1.1.2",
+      "mergedAt": "2026-11-27T13:34:47Z",
+      "number": 23,
+      "state": "MERGED",
+      "title": "Leva a versão 1.1.2 de volta para a develop",
+      "url": "https://github.com/DanMarangon/cofrelo-app/pull/23",
+      "autor": "DanMarangon"
+    },
+    {
+      "baseRefName": "develop",
+      "createdAt": "2026-11-27T13:46:08Z",
+      "headRefName": "docs/leia-me-das-pastas",
+      "mergedAt": "2026-11-27T13:49:33Z",
+      "number": 24,
+      "state": "MERGED",
+      "title": "LEIA-ME nas pastas principais",
+      "url": "https://github.com/DanMarangon/cofrelo-app/pull/24",
+      "autor": "DanMarangon"
+    },
+    {
+      "baseRefName": "main",
+      "createdAt": "2026-11-30T13:39:26Z",
+      "headRefName": "release/1.1.3",
+      "mergedAt": "2026-11-30T13:42:49Z",
+      "number": 25,
+      "state": "MERGED",
+      "title": "Versão 1.1.3",
+      "url": "https://github.com/DanMarangon/cofrelo-app/pull/25",
+      "autor": "DanMarangon"
+    },
+    {
+      "baseRefName": "develop",
+      "createdAt": "2026-11-30T13:42:55Z",
+      "headRefName": "release/1.1.3",
+      "mergedAt": "2026-11-30T13:52:17Z",
+      "number": 26,
+      "state": "MERGED",
+      "title": "Leva a versão 1.1.3 de volta para a develop",
+      "url": "https://github.com/DanMarangon/cofrelo-app/pull/26",
+      "autor": "DanMarangon"
+    },
+    {
+      "baseRefName": "main",
+      "createdAt": "2026-11-30T14:57:11Z",
+      "headRefName": "hotfix/frontend",
+      "mergedAt": "2026-11-30T14:57:24Z",
+      "number": 27,
+      "state": "MERGED",
+      "title": "feat: algumas mudanças e simplificações mínimas",
+      "url": "https://github.com/DanMarangon/cofrelo-app/pull/27",
+      "autor": "henrique-aula"
+    },
+    {
+      "baseRefName": "develop",
+      "createdAt": "2026-11-30T15:56:24Z",
+      "headRefName": "test/csv-edge-case",
+      "mergedAt": null,
+      "number": 28,
+      "state": "OPEN",
+      "title": "test: cobre casos de borda em celulaSegura",
+      "url": "https://github.com/DanMarangon/cofrelo-app/pull/28",
+      "autor": "Kaua-beep-hash"
+    },
+    {
+      "baseRefName": "main",
+      "createdAt": "2026-11-30T17:06:28Z",
+      "headRefName": "style/remove-contador-ajuda",
+      "mergedAt": "2026-11-30T17:10:03Z",
+      "number": 29,
+      "state": "MERGED",
+      "title": "style: remove contador redundante de perguntas na central de ajuda",
+      "url": "https://github.com/DanMarangon/cofrelo-app/pull/29",
+      "autor": "Hideki2006"
+    },
+    {
+      "baseRefName": "main",
+      "createdAt": "2026-11-30T20:08:32Z",
+      "headRefName": "hot-fix/mostrar-senha-cadastro",
+      "mergedAt": "2026-11-30T20:12:33Z",
+      "number": 30,
+      "state": "MERGED",
+      "title": "Adicionado checkbox mostrar senha em cadastro",
+      "url": "https://github.com/DanMarangon/cofrelo-app/pull/30",
+      "autor": "MarceloMiyazaki"
+    },
+    {
+      "baseRefName": "main",
+      "createdAt": "2026-11-30T22:20:02Z",
+      "headRefName": "hotfix/texto-excluir-conta",
+      "mergedAt": "2026-11-30T22:25:07Z",
+      "number": 31,
+      "state": "MERGED",
+      "title": "hotfix: deixa aviso de exclusão de conta mais claro",
+      "url": "https://github.com/DanMarangon/cofrelo-app/pull/31",
+      "autor": "guxta061"
+    },
+    {
+      "baseRefName": "main",
+      "createdAt": "2026-11-30T23:00:31Z",
+      "headRefName": "hotfix/texto-assinatura",
+      "mergedAt": "2026-11-30T23:03:15Z",
+      "number": 32,
+      "state": "MERGED",
+      "title": "hotfix: alteração no texto de registro de assinaturas",
+      "url": "https://github.com/DanMarangon/cofrelo-app/pull/32",
+      "autor": "Kaua-beep-hash"
     }
   ],
   "resumo_ci": {
-    "total": 87,
-    "sucesso": 70,
-    "falha": 11,
+    "total": 131,
+    "sucesso": 112,
+    "falha": 13,
     "cancelada": 6
   },
   "destaques": {
     "sucesso_main": {
       "conclusion": "success",
-      "createdAt": "2026-11-27T10:26:03Z",
-      "databaseId": 45982063522,
-      "displayTitle": "CI",
+      "createdAt": "2026-11-30T23:03:18Z",
+      "databaseId": 46533020177,
+      "displayTitle": "Merge pull request #32 from DanMarangon/hotfix/texto-assinatura",
       "event": "push",
       "headBranch": "main",
-      "headSha": "1901f7888b362adedc4caf04f0b3e40da3e68445",
+      "headSha": "3d3d305d0ad46edb4f14aea42a64affc59035fcf",
       "status": "completed",
-      "updatedAt": "2026-11-27T10:29:44Z",
-      "url": "https://github.com/DanMarangon/cofrelo-app/actions/runs/45982063522",
+      "updatedAt": "2026-11-30T23:06:08Z",
+      "url": "https://github.com/DanMarangon/cofrelo-app/actions/runs/46533020177",
       "workflowName": "CI",
       "jobs": [
         {
-          "nome": "Verificações de segurança",
-          "conclusao": "success",
-          "url": "https://github.com/DanMarangon/cofrelo-app/actions/runs/45982063522/job/140448182963",
-          "passos": [
-            {
-              "nome": "Set up job",
-              "conclusao": "success"
-            },
-            {
-              "nome": "Obter o código com todo o histórico",
-              "conclusao": "success"
-            },
-            {
-              "nome": "Preparar o PHP 8.3",
-              "conclusao": "success"
-            },
-            {
-              "nome": "Dependências com vulnerabilidades conhecidas (composer audit)",
-              "conclusao": "success"
-            },
-            {
-              "nome": "Senhas e chaves esquecidas no código (Gitleaks)",
-              "conclusao": "success"
-            },
-            {
-              "nome": "Segurança dos workflows do GitHub Actions (zizmor)",
-              "conclusao": "success"
-            },
-            {
-              "nome": "Boas práticas do Dockerfile (hadolint)",
-              "conclusao": "success"
-            },
-            {
-              "nome": "Post Obter o código com todo o histórico",
-              "conclusao": "success"
-            },
-            {
-              "nome": "Complete job",
-              "conclusao": "success"
-            }
-          ]
-        },
-        {
           "nome": "Validação e testes",
           "conclusao": "success",
-          "url": "https://github.com/DanMarangon/cofrelo-app/actions/runs/45982063522/job/140448183195",
+          "url": "https://github.com/DanMarangon/cofrelo-app/actions/runs/46533020177/job/142251614320",
           "passos": [
             {
               "nome": "Set up job",
@@ -404,15 +507,58 @@
           ]
         },
         {
+          "nome": "Verificações de segurança",
+          "conclusao": "success",
+          "url": "https://github.com/DanMarangon/cofrelo-app/actions/runs/46533020177/job/142251614873",
+          "passos": [
+            {
+              "nome": "Set up job",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Obter o código com todo o histórico",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Preparar o PHP 8.3",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Dependências com vulnerabilidades conhecidas (composer audit)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Senhas e chaves esquecidas no código (Gitleaks)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Segurança dos workflows do GitHub Actions (zizmor)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Boas práticas do Dockerfile (hadolint)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Post Obter o código com todo o histórico",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Complete job",
+              "conclusao": "success"
+            }
+          ]
+        },
+        {
           "nome": "Resultado dos testes",
           "conclusao": "success",
-          "url": "https://github.com/DanMarangon/cofrelo-app/runs/140449076584",
+          "url": "https://github.com/DanMarangon/cofrelo-app/runs/142252069731",
           "passos": []
         },
         {
           "nome": "Imagem Docker",
           "conclusao": "success",
-          "url": "https://github.com/DanMarangon/cofrelo-app/actions/runs/45982063522/job/140449133477",
+          "url": "https://github.com/DanMarangon/cofrelo-app/actions/runs/46533020177/job/142252119682",
           "passos": [
             {
               "nome": "Set up job",
@@ -488,15 +634,15 @@
     },
     "sucesso_develop": {
       "conclusion": "success",
-      "createdAt": "2026-11-27T10:26:03Z",
-      "databaseId": 45982061584,
-      "displayTitle": "CI",
+      "createdAt": "2026-11-30T13:52:20Z",
+      "databaseId": 46432818961,
+      "displayTitle": "Merge do PR #26: versão 1.1.3 de volta para a develop",
       "event": "push",
       "headBranch": "develop",
-      "headSha": "6e4ec2754f1b66e5651064ff68d9852539c8ed52",
+      "headSha": "55bf0991d28988a0ba1b6fc48bb9e24ec1edc2fb",
       "status": "completed",
-      "updatedAt": "2026-11-27T10:30:35Z",
-      "url": "https://github.com/DanMarangon/cofrelo-app/actions/runs/45982061584",
+      "updatedAt": "2026-11-30T13:55:19Z",
+      "url": "https://github.com/DanMarangon/cofrelo-app/actions/runs/46432818961",
       "workflowName": "CI"
     },
     "falha_controlada": {
@@ -1082,6 +1228,288 @@
     }
   },
   "releases_workflow": [
+    {
+      "conclusion": "success",
+      "createdAt": "2026-11-30T13:42:55Z",
+      "databaseId": 46431191476,
+      "displayTitle": "Versão 1.1.3",
+      "event": "push",
+      "headBranch": "v1.1.3",
+      "headSha": "10fbe0df7a7ce625c6ed57749b9c70c6e16d5436",
+      "status": "completed",
+      "updatedAt": "2026-11-30T13:46:03Z",
+      "url": "https://github.com/DanMarangon/cofrelo-app/actions/runs/46431191476",
+      "workflowName": "Release",
+      "jobs": [
+        {
+          "nome": "Publicar a versão",
+          "conclusao": "success",
+          "url": "https://github.com/DanMarangon/cofrelo-app/actions/runs/46431191476/job/141891111813",
+          "passos": [
+            {
+              "nome": "Set up job",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Obter o código com o histórico (para as notas da versão)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Ler a versão da tag",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Definir as tags da imagem",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Preparar o Docker Buildx",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Entrar no GitHub Container Registry",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Construir e publicar a imagem versionada",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Empacotar a imagem para anexar à release",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Vulnerabilidades da imagem publicada (Trivy)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Escrever as notas da versão",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Criar a release no GitHub com a imagem anexada",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Post Vulnerabilidades da imagem publicada (Trivy)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Post Construir e publicar a imagem versionada",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Post Entrar no GitHub Container Registry",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Post Preparar o Docker Buildx",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Post Obter o código com o histórico (para as notas da versão)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Complete job",
+              "conclusao": "success"
+            }
+          ]
+        },
+        {
+          "nome": "Homologação da versão publicada",
+          "conclusao": "success",
+          "url": "https://github.com/DanMarangon/cofrelo-app/actions/runs/46431191476/job/141892529455",
+          "passos": [
+            {
+              "nome": "Set up job",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Obter o código (Docker Compose e scripts)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Entrar no GitHub Container Registry",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Criar o .env da homologação com senhas aleatórias",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Implantar a imagem publicada (sem construir nada)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Testes de fumaça na versão implantada",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Mostrar os logs se algo falhar",
+              "conclusao": "skipped"
+            },
+            {
+              "nome": "Resumo",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Post Entrar no GitHub Container Registry",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Post Obter o código (Docker Compose e scripts)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Complete job",
+              "conclusao": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-11-27T13:30:39Z",
+      "databaseId": 46007713631,
+      "displayTitle": "Versão 1.1.2",
+      "event": "push",
+      "headBranch": "v1.1.2",
+      "headSha": "fe96c6e6ee65b39757a73c2be0d3ecef6a120b66",
+      "status": "completed",
+      "updatedAt": "2026-11-27T13:34:25Z",
+      "url": "https://github.com/DanMarangon/cofrelo-app/actions/runs/46007713631",
+      "workflowName": "Release",
+      "jobs": [
+        {
+          "nome": "Publicar a versão",
+          "conclusao": "success",
+          "url": "https://github.com/DanMarangon/cofrelo-app/actions/runs/46007713631/job/140535000486",
+          "passos": [
+            {
+              "nome": "Set up job",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Obter o código com o histórico (para as notas da versão)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Ler a versão da tag",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Definir as tags da imagem",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Preparar o Docker Buildx",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Entrar no GitHub Container Registry",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Construir e publicar a imagem versionada",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Empacotar a imagem para anexar à release",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Vulnerabilidades da imagem publicada (Trivy)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Escrever as notas da versão",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Criar a release no GitHub com a imagem anexada",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Post Vulnerabilidades da imagem publicada (Trivy)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Post Construir e publicar a imagem versionada",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Post Entrar no GitHub Container Registry",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Post Preparar o Docker Buildx",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Post Obter o código com o histórico (para as notas da versão)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Complete job",
+              "conclusao": "success"
+            }
+          ]
+        },
+        {
+          "nome": "Homologação da versão publicada",
+          "conclusao": "success",
+          "url": "https://github.com/DanMarangon/cofrelo-app/actions/runs/46007713631/job/140536446532",
+          "passos": [
+            {
+              "nome": "Set up job",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Obter o código (Docker Compose e scripts)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Entrar no GitHub Container Registry",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Criar o .env da homologação com senhas aleatórias",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Implantar a imagem publicada (sem construir nada)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Testes de fumaça na versão implantada",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Mostrar os logs se algo falhar",
+              "conclusao": "skipped"
+            },
+            {
+              "nome": "Resumo",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Post Entrar no GitHub Container Registry",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Post Obter o código (Docker Compose e scripts)",
+              "conclusao": "success"
+            },
+            {
+              "nome": "Complete job",
+              "conclusao": "success"
+            }
+          ]
+        }
+      ]
+    },
     {
       "conclusion": "success",
       "createdAt": "2026-11-27T10:39:55Z",
@@ -1930,6 +2358,86 @@
     }
   ],
   "releases": [
+    {
+      "assets": [
+        {
+          "nome": "cofrelo-imagem-1.1.3.tar.gz",
+          "tamanho": 176244391,
+          "url": "https://github.com/DanMarangon/cofrelo-app/releases/download/v1.1.3/cofrelo-imagem-1.1.3.tar.gz"
+        },
+        {
+          "nome": "docker-compose.yml",
+          "tamanho": 2940,
+          "url": "https://github.com/DanMarangon/cofrelo-app/releases/download/v1.1.3/docker-compose.yml"
+        },
+        {
+          "nome": "imagem-1.1.3.txt",
+          "tamanho": 350,
+          "url": "https://github.com/DanMarangon/cofrelo-app/releases/download/v1.1.3/imagem-1.1.3.txt"
+        },
+        {
+          "nome": "implantar.ps1",
+          "tamanho": 7226,
+          "url": "https://github.com/DanMarangon/cofrelo-app/releases/download/v1.1.3/implantar.ps1"
+        },
+        {
+          "nome": "implantar.sh",
+          "tamanho": 4219,
+          "url": "https://github.com/DanMarangon/cofrelo-app/releases/download/v1.1.3/implantar.sh"
+        },
+        {
+          "nome": "SHA256SUMS",
+          "tamanho": 421,
+          "url": "https://github.com/DanMarangon/cofrelo-app/releases/download/v1.1.3/SHA256SUMS"
+        }
+      ],
+      "body": "## Cofrelo 1.1.3\n\nImagem: `ghcr.io/danmarangon/cofrelo-app:1.1.3` (também `latest`)\n\nDigest: `sha256:07c6010a7a9c581d0356aa587d80161bb4da8f5de397210c61ec3d722116056c`\n\n### Como implantar\n\n```powershell\n.\\scripts\\implantar.ps1 -Versao 1.1.3\n```\n\nO script troca a versão no Docker Compose, confere o /health e volta para a versão anterior se a nova não ficar saudável.\n\n### Mudanças desde v1.1.2\n\n- docs: changelog da versão 1.1.3\n- docs: LEIA-ME em cada pasta principal explicando o papel das subpastas\n",
+      "name": "Cofrelo 1.1.3",
+      "publishedAt": "2026-11-30T13:45:04Z",
+      "tagName": "v1.1.3",
+      "url": "https://github.com/DanMarangon/cofrelo-app/releases/tag/v1.1.3",
+      "imagem_txt": "imagem=ghcr.io/danmarangon/cofrelo-app:1.1.3\ndigest=sha256:07c6010a7a9c581d0356aa587d80161bb4da8f5de397210c61ec3d722116056c\nid=sha256:07c6010a7a9c581d0356aa587d80161bb4da8f5de397210c61ec3d722116056c\ncommit=10fbe0df7a7ce625c6ed57749b9c70c6e16d5436\nexecucao=https://github.com/DanMarangon/cofrelo-app/actions/runs/46431191476\ndata=2026-11-30T13:44:28Z\n"
+    },
+    {
+      "assets": [
+        {
+          "nome": "cofrelo-imagem-1.1.2.tar.gz",
+          "tamanho": 176234297,
+          "url": "https://github.com/DanMarangon/cofrelo-app/releases/download/v1.1.2/cofrelo-imagem-1.1.2.tar.gz"
+        },
+        {
+          "nome": "docker-compose.yml",
+          "tamanho": 2940,
+          "url": "https://github.com/DanMarangon/cofrelo-app/releases/download/v1.1.2/docker-compose.yml"
+        },
+        {
+          "nome": "imagem-1.1.2.txt",
+          "tamanho": 350,
+          "url": "https://github.com/DanMarangon/cofrelo-app/releases/download/v1.1.2/imagem-1.1.2.txt"
+        },
+        {
+          "nome": "implantar.ps1",
+          "tamanho": 7226,
+          "url": "https://github.com/DanMarangon/cofrelo-app/releases/download/v1.1.2/implantar.ps1"
+        },
+        {
+          "nome": "implantar.sh",
+          "tamanho": 4219,
+          "url": "https://github.com/DanMarangon/cofrelo-app/releases/download/v1.1.2/implantar.sh"
+        },
+        {
+          "nome": "SHA256SUMS",
+          "tamanho": 421,
+          "url": "https://github.com/DanMarangon/cofrelo-app/releases/download/v1.1.2/SHA256SUMS"
+        }
+      ],
+      "body": "## Cofrelo 1.1.2\n\nImagem: `ghcr.io/danmarangon/cofrelo-app:1.1.2` (também `latest`)\n\nDigest: `sha256:9121a0e07b1deb2fdbca79737b563b4da596822efb612d021f78232c5325372a`\n\n### Como implantar\n\n```powershell\n.\\scripts\\implantar.ps1 -Versao 1.1.2\n```\n\nO script troca a versão no Docker Compose, confere o /health e volta para a versão anterior se a nova não ficar saudável.\n\n### Mudanças desde v1.1.1\n\n- docs: changelog da versão 1.1.2\n- docs: guia do código, documento das tecnologias e evidências atualizadas\n- refactor: código mais fácil de ler para quem está começando\n",
+      "name": "Cofrelo 1.1.2",
+      "publishedAt": "2026-11-27T13:33:22Z",
+      "tagName": "v1.1.2",
+      "url": "https://github.com/DanMarangon/cofrelo-app/releases/tag/v1.1.2",
+      "imagem_txt": "imagem=ghcr.io/danmarangon/cofrelo-app:1.1.2\ndigest=sha256:9121a0e07b1deb2fdbca79737b563b4da596822efb612d021f78232c5325372a\nid=sha256:9121a0e07b1deb2fdbca79737b563b4da596822efb612d021f78232c5325372a\ncommit=fe96c6e6ee65b39757a73c2be0d3ecef6a120b66\nexecucao=https://github.com/DanMarangon/cofrelo-app/actions/runs/46007713631\ndata=2026-11-27T13:32:44Z\n"
+    },
     {
       "assets": [
         {

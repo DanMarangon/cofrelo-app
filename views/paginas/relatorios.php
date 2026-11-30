@@ -1,7 +1,5 @@
 <section class="pagina-cabecalho">
     <div>
-        <h2>Entenda seus números. Planeje melhor.</h2>
-        <p>Veja a evolução das suas finanças e descubra oportunidades para economizar.</p>
     </div>
     <div class="pagina-acoes">
         <div class="ancora">
@@ -86,7 +84,6 @@
     <div class="cartao-cabecalho">
         <div>
             <h3>Seu ano em gastos</h3>
-            <p>Cada quadrado é um dia. Quanto mais escuro, mais você gastou naquele dia.</p>
         </div>
     </div>
     <div class="mapa grafico" id="mapa-gastos" role="img" aria-label="Mapa de gastos diários do último ano" tabindex="0"></div>

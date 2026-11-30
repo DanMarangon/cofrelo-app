@@ -12,8 +12,6 @@ $orcamento = $antigos['orcamento_mensal'] ?? number_format((float) $usuario['orc
 ?>
 <section class="pagina-cabecalho">
     <div>
-        <h2>Do seu jeito.</h2>
-        <p>Atualize seus dados, o orçamento do mês e a sua senha.</p>
     </div>
 </section>
 

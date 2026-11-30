@@ -1,7 +1,5 @@
 <section class="pagina-cabecalho">
     <div>
-        <h2>Cada movimento, no seu controle.</h2>
-        <p>Consulte suas movimentações e mantenha tudo organizado.</p>
     </div>
     <div class="pagina-acoes">
         <button class="botao botao-primario" type="button" data-nova-transacao>

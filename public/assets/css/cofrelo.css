@@ -532,7 +532,7 @@ img, svg { display: block; }
 .patrimonio { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; padding: 26px 28px; background: var(--verde); color: #fff; }
 .patrimonio .sobretitulo { font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255, 255, 255, 0.85); }
 .patrimonio strong { display: block; margin: 8px 0 6px; font-size: 36px; font-weight: 600; letter-spacing: -0.02em; }
-.patrimonio .destaque-lima { color: var(--lima); font-size: 18px; font-weight: 500; display: inline-flex; align-items: center; gap: 8px; }
+.patrimonio .destaque-lima { color: var(--lima); font-size: 26px; font-weight: 500; display: inline-flex; align-items: center; gap: 8px; }
 
 /* Metas */
 .meta-cartao { display: flex; flex-direction: column; gap: 10px; }

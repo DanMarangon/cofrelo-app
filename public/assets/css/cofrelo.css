@@ -568,7 +568,7 @@ img, svg { display: block; }
 .secao-config p { margin-top: 4px; font-size: 12.5px; color: var(--texto-2); }
 .secao-config form { max-width: 520px; }
 
-.perguntas { display: flex; flex-direction: column; gap: 8px; margin-top: 16px; }
+.perguntas { display: flex; flex-direction: column; gap: 8px; margin-top: 20px; }
 .pergunta { border-radius: var(--raio); background: var(--verde-suave); }
 .pergunta summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px; cursor: pointer; list-style: none; font-weight: 600; font-size: 13.5px; }
 .pergunta summary::-webkit-details-marker { display: none; }

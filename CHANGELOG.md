@@ -4,6 +4,23 @@ Todas as mudanças importantes do Cofrelo ficam registradas aqui. O formato segu
 
 Cada versão tem uma tag `vX.Y.Z` na `main`, uma release no GitHub e a imagem `ghcr.io/danmarangon/cofrelo-app:X.Y.Z`.
 
+## [1.1.4] - 2026-11-30
+
+### Adicionado
+
+- Caixa "Mostrar senhas" no cadastro (PR #30).
+
+### Alterado
+
+- Telas mais limpas: saem as frases de abertura das páginas e o "Meu espaço" do topo, e o valor em destaque do patrimônio fica maior (PR #27).
+- Central de ajuda sem o contador de perguntas e com mais espaço entre a busca e a lista (PR #29).
+- Textos mais claros no aviso de exclusão da conta (PR #31) e no registro de assinaturas (PR #32).
+- Documentos de entrega e capturas de tela refeitos com as telas novas.
+
+### Corrigido
+
+- O espaço entre a busca e as perguntas da central de ajuda passou para o CSS: o estilo inline era bloqueado pela política de segurança de conteúdo (CSP).
+
 ## [1.1.3] - 2026-11-30
 
 ### Adicionado

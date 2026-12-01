@@ -28,7 +28,6 @@ $perguntas = [
             <svg class="icone" aria-hidden="true"><use href="#i-busca"/></svg>
             <input class="entrada" type="search" id="busca-ajuda" placeholder="Buscar nas perguntas" autocomplete="off">
         </label>
-        <div aria-hidden="true" style="height: 20px;"></div>
         <div class="perguntas" id="lista-perguntas">
             <?php foreach ($perguntas as [$pergunta, $resposta]): ?>
                 <details class="pergunta">

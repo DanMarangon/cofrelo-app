@@ -1,5 +1,6 @@
 <section class="pagina-cabecalho">
     <div>
+        <h2 class="visualmente-oculto">Suas metas</h2>
     </div>
     <div class="pagina-acoes">
         <button class="botao botao-primario" type="button" id="criar-meta">

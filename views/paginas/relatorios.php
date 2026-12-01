@@ -1,5 +1,6 @@
 <section class="pagina-cabecalho">
     <div>
+        <h2 class="visualmente-oculto">Seus relatórios</h2>
     </div>
     <div class="pagina-acoes">
         <div class="ancora">

@@ -361,10 +361,9 @@ def deck_dw() -> list[Path]:
     # 12. encerramento
     s = d.slide(escuro=True)
     d.texto(s, 0.8, 2.2, 11.5, 1.2, "Obrigado!", 66, BRANCO, negrito=True)
-    d.texto(s, 0.8, 3.5, 11.5, 0.6, "Perguntas?", 28, LIMA)
     d.texto(s, 0.8, 5.2, 11.5, 0.5, p["repositorio"], 18, BRANCO)
     d.texto(s, 0.8, 5.7, 11.5, 0.5, f"{dw['grupo']}: " + ", ".join(nomes), 14, LIMA)
-    d.notas(s, "Encerramento. Agradeça, abra para perguntas e deixe o link do repositório na tela.")
+    d.notas(s, "Encerramento. Agradeça e deixe o link do repositório na tela.")
 
     pptx = d.salvar(c.ENTREGAS / f"Apresentação DW - {p['projeto']}.pptx", f"{dw['grupo']} – {dw['disciplina']}", f"{p['projeto']} – apresentação de {dw['disciplina']}")
     return [pptx, powerpoint_para_pdf(pptx, pptx.with_suffix(".pdf"))]
@@ -548,10 +547,9 @@ def deck_devops() -> list[Path]:
     # 10. encerramento
     s = d.slide(escuro=True)
     d.texto(s, 0.8, 2.2, 11.5, 1.2, "Obrigado!", 66, BRANCO, negrito=True)
-    d.texto(s, 0.8, 3.5, 11.5, 0.6, "Perguntas?", 28, LIMA)
     d.texto(s, 0.8, 5.0, 11.5, 0.5, p["repositorio"], 18, BRANCO)
     d.texto(s, 0.8, 5.5, 11.5, 0.5, f"Imagem: {p['imagem_docker']}", 14, LIMA)
-    d.notas(s, "Encerramento. Deixe na tela o repositório e a imagem. Os dois da dupla respondem às perguntas.")
+    d.notas(s, "Encerramento. Agradeça e deixe na tela o repositório e a imagem.")
 
     pptx = d.salvar(c.ENTREGAS / f"Apresentação DevOps - {p['projeto']}.pptx", f"{p['projeto']} – {dv['disciplina']}", f"{p['projeto']} – apresentação de {dv['disciplina']}")
     return [pptx, powerpoint_para_pdf(pptx, pptx.with_suffix(".pdf"))]

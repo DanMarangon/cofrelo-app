@@ -1,7 +1,6 @@
 <section class="pagina-cabecalho">
     <div>
-        <h2>Todas as suas contas, juntas.</h2>
-        <p>Uma visão completa de onde está o seu dinheiro.</p>
+        <h2 class="visualmente-oculto">Suas contas</h2>
     </div>
     <div class="pagina-acoes">
         <button class="botao botao-primario" type="button" id="adicionar-conta">
@@ -31,7 +30,6 @@
     <div class="cartao-cabecalho">
         <div>
             <h3>Movimentações entre contas</h3>
-            <p>Organize seu dinheiro sem alterar o saldo total.</p>
         </div>
         <button class="botao botao-secundario botao-pequeno" type="button" id="nova-transferencia">
             <svg class="icone icone-sm" aria-hidden="true"><use href="#i-transacoes"/></svg>Nova transferência

@@ -42,6 +42,7 @@
         </div>
         <div class="progresso" id="forca-senha"><span></span></div>
         <small class="texto-2" id="forca-senha-texto">Use pelo menos 8 caracteres, com letras e números.</small>
+        <label class="texto-2"><input type="checkbox" id="mostrar-senha-cadastro"> Mostrar senhas</label>
         <button class="botao botao-primario botao-largo" type="submit">Criar conta</button>
     </form>
 

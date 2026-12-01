@@ -1,7 +1,6 @@
 <section class="pagina-cabecalho">
     <div>
-        <h2>Dê um destino aos seus sonhos.</h2>
-        <p>Transforme planos em conquistas, um passo de cada vez.</p>
+        <h2 class="visualmente-oculto">Suas metas</h2>
     </div>
     <div class="pagina-acoes">
         <button class="botao botao-primario" type="button" id="criar-meta">
@@ -14,7 +13,6 @@
     <article class="cartao indicador indicador-destaque">
         <div class="indicador-topo"><span>Total reservado</span></div>
         <strong class="indicador-valor esqueleto" id="total-reservado">R$ 00.000,00</strong>
-        <div class="indicador-rodape"><span class="destaque-lima">Seu dinheiro construindo o futuro</span></div>
     </article>
     <article class="cartao indicador">
         <div class="indicador-topo"><span>Metas ativas</span></div>
@@ -43,7 +41,7 @@
     <div class="cartao-cabecalho">
         <div>
             <h3 id="titulo-simulador">Simulador de metas</h3>
-            <p>Descubra quanto guardar por mês. Os resultados mudam enquanto você digita.</p>
+            <p>Consulte rapidamente quanto é necessário guardar por mês</p>
         </div>
     </div>
     <div class="simulador">
@@ -111,7 +109,7 @@
             </div>
             <div class="campo" data-campo="descricao">
                 <label for="mm-descricao">Frase de motivação (opcional)</label>
-                <input class="entrada" id="mm-descricao" name="descricao" maxlength="120" placeholder="Ex.: Novas memórias começam aqui.">
+                <input class="entrada" id="mm-descricao" name="descricao" maxlength="120" placeholder="Ex.: Fugir do escritório">
             </div>
             <div class="linha-campos">
                 <div class="campo" data-campo="valor_objetivo">

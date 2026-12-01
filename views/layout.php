@@ -77,7 +77,6 @@ $menuPreferencias = [
                     <svg class="icone" aria-hidden="true"><use href="#i-menu"/></svg>
                 </button>
                 <div class="topo-titulo">
-                    <span>Meu espaço</span>
                     <h1><?= e($titulo) ?></h1>
                 </div>
             </div>

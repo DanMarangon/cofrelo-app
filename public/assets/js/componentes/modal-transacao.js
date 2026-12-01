@@ -30,7 +30,7 @@ const SUBTITULOS = {
   despesa: 'Registre uma saída de dinheiro.',
   receita: 'Registre uma entrada de dinheiro.',
   transferencia: 'Mova dinheiro entre as suas contas, sem mudar o saldo total.',
-  assinatura: 'Uma cobrança que se repete todo mês, como streaming ou academia.',
+  assinatura: 'Registre uma assinatura que se repete todo mês, como streaming ou academia.',
 };
 
 if (formulario) {

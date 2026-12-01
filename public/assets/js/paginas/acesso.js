@@ -7,6 +7,13 @@ mostrarSenha?.addEventListener('change', () => {
   document.getElementById('acesso-senha').type = mostrarSenha.checked ? 'text' : 'password';
 });
 
+const mostrarSenhaCadastro = document.getElementById('mostrar-senha-cadastro');
+mostrarSenhaCadastro?.addEventListener('change', () => {
+  const tipo = mostrarSenhaCadastro.checked ? 'text' : 'password';
+  document.getElementById('cad-senha').type = tipo;
+  document.getElementById('cad-confirmacao').type = tipo;
+});
+
 document.getElementById('usar-demo')?.addEventListener('click', () => {
   document.getElementById('acesso-email').value = 'mariana@cofrelo.app';
   document.getElementById('acesso-senha').value = 'cofrelo123';

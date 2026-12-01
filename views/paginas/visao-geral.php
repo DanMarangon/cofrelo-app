@@ -1,7 +1,6 @@
 <section class="pagina-cabecalho">
     <div>
-        <h2>Seu dinheiro, com mais clareza.</h2>
-        <p>Acompanhe suas finanças e planeje seus próximos passos.</p>
+        <h2 class="visualmente-oculto">Resumo do mês</h2>
     </div>
     <div class="pagina-acoes">
         <div class="ancora">
@@ -30,7 +29,7 @@
     <article class="cartao indicador">
         <div class="indicador-topo">
             <span>Receitas do mês</span>
-            <svg class="icone positivo" aria-hidden="true"><use href="#i-receita"/></svg>
+            <span class="icone-caixa"><svg class="icone" aria-hidden="true"><use href="#i-receita"/></svg></span>
         </div>
         <strong class="indicador-valor esqueleto" id="receitas">R$ 0.000,00</strong>
         <div class="indicador-rodape">
@@ -41,7 +40,7 @@
     <article class="cartao indicador">
         <div class="indicador-topo">
             <span>Despesas do mês</span>
-            <svg class="icone" aria-hidden="true"><use href="#i-despesa"/></svg>
+            <span class="icone-caixa"><svg class="icone" aria-hidden="true"><use href="#i-despesa"/></svg></span>
         </div>
         <strong class="indicador-valor esqueleto" id="despesas">R$ 0.000,00</strong>
         <div class="indicador-rodape">
@@ -56,7 +55,6 @@
         <div class="cartao-cabecalho">
             <div>
                 <h3>Fluxo de caixa</h3>
-                <p>O equilíbrio entre o que entra e o que sai.</p>
             </div>
             <div class="legenda">
                 <span><i class="ponto" data-cor="receita"></i>Receitas</span>
@@ -69,8 +67,7 @@
     <article class="cartao">
         <div class="cartao-cabecalho">
             <div>
-                <h3>Onde você mais gastou</h3>
-                <p>Distribuição das despesas neste mês</p>
+                <h3>Distribuição das despesas neste mês</h3>
             </div>
         </div>
         <div class="rosca-area">
@@ -101,8 +98,7 @@
     </article>
 
     <article class="cartao cartao-meta" id="cartao-meta">
-        <span class="sobretitulo">Um passo de cada vez</span>
-        <h3>Seu próximo sonho está mais perto.</h3>
+        <h3>Seu próximo objetivo está mais perto.</h3>
         <div class="meta-linha">
             <span id="meta-nome">Carregando meta…</span>
             <span class="positivo" id="meta-percentual"></span>

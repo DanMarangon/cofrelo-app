@@ -12,8 +12,7 @@ $orcamento = $antigos['orcamento_mensal'] ?? number_format((float) $usuario['orc
 ?>
 <section class="pagina-cabecalho">
     <div>
-        <h2>Do seu jeito.</h2>
-        <p>Atualize seus dados, o orçamento do mês e a sua senha.</p>
+        <h2 class="visualmente-oculto">Suas configurações</h2>
     </div>
 </section>
 
@@ -72,12 +71,12 @@ $orcamento = $antigos['orcamento_mensal'] ?? number_format((float) $usuario['orc
     <div class="secao-config">
         <div>
             <h3>Excluir conta</h3>
-            <p>Apaga você, suas contas, transações, assinaturas e metas. Não dá para desfazer.</p>
+            <p>Apaga permanentemente você, suas contas, transações, assinaturas e metas. Esta ação não pode ser desfeita.</p>
         </div>
         <form class="formulario" method="post" action="<?= e(url('/configuracoes/excluir')) ?>" id="form-excluir">
             <input type="hidden" name="_csrf" value="<?= e($csrf) ?>">
             <div class="campo">
-                <label for="cfg-confirmar-exclusao">Para confirmar, digite EXCLUIR</label>
+                <label for="cfg-confirmar-exclusao">Para confirmar que deseja excluir a sua conta permanentemente, digite EXCLUIR</label>
                 <input class="entrada" id="cfg-confirmar-exclusao" name="confirmacao" autocomplete="off">
             </div>
             <div class="campo">

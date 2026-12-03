@@ -33,4 +33,11 @@ final class ExportacaoCsvTest extends TestCase
         $csv = Relatorio::montarCsv([['Descrição', 'Valor'], ['=1+1', '-12,50']]);
         self::assertSame("Descrição;Valor\n'=1+1;-12,50\n", $csv);
     }
+
+    public function testCasosDeBordaDePrefixoENumeroDecimal(): void
+    {
+    self::assertSame(' =SUM(A1)', Relatorio::celulaSegura(' =SUM(A1)'));
+    self::assertSame("'\r=CMD()", Relatorio::celulaSegura("\r=CMD()"));
+    self::assertSame('-10,5', Relatorio::celulaSegura('-10,5'));
+    }
 }

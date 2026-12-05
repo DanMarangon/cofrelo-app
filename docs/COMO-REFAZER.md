@@ -1,6 +1,6 @@
 # Como refazer as evidências e os documentos
 
-Todos os documentos de entrega são gerados por scripts. Para mudar um nome, trocar a dupla de DevOps ou refazer as capturas, edite os dados e rode de novo. Nada precisa ser montado à mão.
+Todos os documentos de entrega são gerados por scripts. Para mudar um nome, trocar o grupo de DevOps ou refazer as capturas, edite os dados e rode de novo. Nada precisa ser montado à mão.
 
 ## O que fica em cada pasta
 
@@ -17,10 +17,10 @@ Todos os documentos de entrega são gerados por scripts. Para mudar um nome, tro
 - Microsoft Edge (capturas e PDF de evidências), Word e PowerPoint (exportar os PDFs da documentação e dos slides)
 - Docker Desktop, para a aplicação, e GitHub CLI autenticado (`gh auth login`), para a coleta dos dados do GitHub
 
-## Trocar nomes, dupla de DevOps, link do Figma ou referências
+## Trocar nomes, grupo de DevOps, link do Figma ou referências
 
 1. Edite `docs/ferramentas/projeto.json`:
-   - `devops.dupla`: nome e RA do segundo integrante da dupla. Enquanto estiver vazio, os documentos de DevOps mostram um aviso em vermelho.
+   - `devops.integrantes`: nome, RA e usuário do GitHub de cada integrante do grupo de DevOps. Um nome vazio aparece como aviso em vermelho.
    - `dw.integrantes`: nomes completos e RAs do grupo de DW.
    - `figma`: link do protótipo. Com o link preenchido, a documentação passa a citá-lo.
    - `referencias_extras`: o livro-texto da disciplina ou outras referências, no formato ABNT.

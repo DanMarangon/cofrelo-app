@@ -100,7 +100,7 @@ def gerar() -> Path:
     p = c.projeto()
     dados = json.loads((PIPELINE / "dados.json").read_text(encoding="utf-8")) if (PIPELINE / "dados.json").exists() else {}
     repo = p["repositorio"]
-    dupla = c.dupla_devops()
+    grupo = c.integrantes_devops()
     destaques = dados.get("destaques", {})
     partes: list[str] = []
 
@@ -108,7 +108,7 @@ def gerar() -> Path:
     nomes = "".join(
         f'<dd class="{"pendente" if pessoa.get("pendente") else ""}">{e(c.nome_com_ra(pessoa))}</dd>' if i == 0 else
         f'<dt></dt><dd class="{"pendente" if pessoa.get("pendente") else ""}">{e(c.nome_com_ra(pessoa))}</dd>'
-        for i, pessoa in enumerate(dupla))
+        for i, pessoa in enumerate(grupo))
     partes.append(f"""
 <section class="capa">
   <div class="faixa"><p>{e(p['devops']['disciplina'])} · projeto final</p><h1>Evidências do projeto: {e(p['projeto'])}</h1>
@@ -116,7 +116,7 @@ def gerar() -> Path:
   <dl>
     <dt>Instituição</dt><dd>{e(p['instituicao'])} · {e(p['curso'])}</dd>
     <dt>Disciplina</dt><dd>{e(p['devops']['disciplina'])}{(' · Prof. ' + e(p['devops']['professor'])) if p['devops']['professor'] else ''}</dd>
-    <dt>Dupla</dt>{nomes}
+    <dt>Grupo</dt>{nomes}
     <dt>Repositório</dt><dd>{link(repo)}</dd>
     <dt>Imagem Docker</dt><dd><code>{e(p['imagem_docker'])}</code></dd>
     <dt>Gerado em</dt><dd>{datetime.now().strftime('%d/%m/%Y %H:%M')}</dd>
@@ -152,13 +152,23 @@ curl http://localhost:8080/health</pre>
 
     # ------------------------------------------------------------------ 2 integrantes
     prs = dados.get("prs", [])
-    pendente = any(pessoa.get("pendente") for pessoa in dupla)
-    aviso = ('<p class="nota"><b>Pendente:</b> o nome do segundo integrante da dupla ainda não foi informado. Ele deve ser '
-             'preenchido em <code>docs/ferramentas/projeto.json</code> e este PDF gerado de novo. A colaboração dele '
-             '(revisão de Pull Requests e commits próprios) também precisa aparecer no repositório.</p>') if pendente else ""
+    pendente = any(pessoa.get("pendente") for pessoa in grupo)
+    aviso = ('<p class="nota"><b>Pendente:</b> falta o nome de um integrante do grupo. Ele deve ser preenchido em '
+             '<code>docs/ferramentas/projeto.json</code> e este PDF gerado de novo.</p>') if pendente else ""
+    prs_por_autor = {}
+    for pr in prs:
+        prs_por_autor.setdefault(pr["autor"], []).append(pr)
+
+    def contribuicao(pessoa: dict) -> str:
+        dele = prs_por_autor.get(pessoa.get("github", ""), [])
+        if not dele:
+            return "—"
+        return "; ".join(f'{link(pr["url"], f"#{pr['number']}")} {e(pr["title"])}' for pr in sorted(dele, key=lambda pr: pr["number"])[:4]) + (
+            f" e mais {len(dele) - 4}" if len(dele) > 4 else "")
     partes.append(f"""
 <h2>2. Integrantes e colaboração</h2>
-{tabela(["Integrante", "RA"], [[e(pessoa['nome']), e(pessoa.get('ra') or '—')] for pessoa in dupla])}
+{tabela(["Integrante", "RA", "GitHub", "Pull Requests próprios"], [[e(pessoa['nome']), e(pessoa.get('ra') or '—'),
+        f"<code>{e(pessoa.get('github') or '—')}</code>", contribuicao(pessoa)] for pessoa in grupo])}
 {aviso}
 <p>Todo o trabalho entrou por branches e Pull Requests: {len(prs)} Pull Requests até a coleta de {e(dados.get('coletado_em', '')[:10])}, cada um com o CI rodando antes do merge.</p>""")
 
@@ -234,6 +244,11 @@ seguinte. O CI voltou a ficar verde e o Pull Request foi mesclado.</p>
          "Uso da tag <code>v0.36.0</code> e, depois, das actions fixadas pelo SHA do commit."],
         ["Dependabot (PRs #13 a #15)", "Execuções do Dependabot não recebem os segredos do Actions; sem <code>MYSQL_SENHA_TESTES</code>, o MySQL de testes não sobe.",
          "Cadastrar o mesmo segredo em Settings → Secrets and variables → Dependabot."],
+        [link(f"{repo}/actions/runs/46455174935", "Teste do CSV (PR #28)"),
+         "Kauã escreveu testes de borda para <code>celulaSegura</code> (proteção contra injeção de fórmulas no CSV). Um deles "
+         "esperava <code>'-10,5</code>, mas um número negativo comum não é fórmula e sai sem o apóstrofo: 66 testes, 1 falha.",
+         f"O próprio Kauã ajustou a expectativa para <code>-10,5</code> no commit <code>f1844e0</code> e o CI "
+         f"{link(f'{repo}/actions/runs/46459570829', 'voltou a ficar verde')}."],
     ])}""")
 
     # ------------------------------------------------------------------ 7 testes

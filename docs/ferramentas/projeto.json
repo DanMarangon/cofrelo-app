@@ -30,9 +30,10 @@
   "devops": {
     "disciplina": "Integração DevOps",
     "professor": "Daniel Lim-Apo",
-    "dupla": [
-      { "nome": "Dan Ramos Marques Marangon", "ra": "22502303" },
-      { "nome": "", "ra": "" }
+    "integrantes": [
+      { "nome": "Dan Ramos Marques Marangon", "ra": "22502303", "github": "DanMarangon" },
+      { "nome": "Kauã Oliveira", "ra": "", "github": "Kaua-beep-hash" },
+      { "nome": "Rafael Hideki", "ra": "", "github": "Hideki2006" }
     ]
   },
 

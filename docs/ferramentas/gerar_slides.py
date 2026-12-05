@@ -373,7 +373,7 @@ def deck_dw() -> list[Path]:
 def deck_devops() -> list[Path]:
     p = c.projeto()
     dv = p["devops"]
-    dupla = c.dupla_devops()
+    grupo = c.integrantes_devops()
     dados_arquivo = c.EVIDENCIAS / "pipeline" / "dados.json"
     dados = json.loads(dados_arquivo.read_text(encoding="utf-8")) if dados_arquivo.exists() else {}
     prs = dados.get("prs", [])
@@ -385,10 +385,10 @@ def deck_devops() -> list[Path]:
     d.texto(s, 0.8, 0.8, 9, 0.4, f"{dv['disciplina'].upper()} · PROJETO FINAL", 14, LIMA, negrito=True)
     d.texto(s, 0.8, 1.5, 11, 1.4, p["projeto"], 80, BRANCO, negrito=True)
     d.texto(s, 0.8, 2.95, 11, 0.6, "Da branch à produção: CI, artefato, implantação com rollback e observabilidade", 24, LIMA)
-    d.texto(s, 0.8, 4.5, 11, 1.2, ["Dupla"] + [pessoa["nome"] for pessoa in dupla], 16, BRANCO, espaco_depois=2)
+    d.texto(s, 0.8, 4.5, 11, 1.2, ["Grupo"] + [pessoa["nome"] for pessoa in grupo], 16, BRANCO, espaco_depois=2)
     professor = f"Prof. {dv['professor']} · " if dv["professor"] else ""
     d.texto(s, 0.8, 6.6, 11, 0.4, f"{professor}{p['instituicao']}", 12, LIMA)
-    d.notas(s, "Abertura. A dupla se apresenta. O Cofrelo é a aplicação; o foco aqui é o caminho do código até a "
+    d.notas(s, "Abertura. O grupo se apresenta. O Cofrelo é a aplicação; o foco aqui é o caminho do código até a "
                "aplicação rodando: Git, pipeline, testes, artefato, implantação, segurança e observabilidade.")
 
     # 2. aplicação
@@ -422,10 +422,10 @@ def deck_devops() -> list[Path]:
     mesclados = sum(pr["state"] == "MERGED" for pr in prs)
     d.numero_grande(s, 7.6, 1.85, 2.4, str(len(prs) or "—"), "Pull Requests")
     d.numero_grande(s, 10.2, 1.85, 2.5, str(mesclados or "—"), "mesclados com CI verde")
-    d.texto(s, 7.6, 3.75, 5.1, 2.4, ["Commits no padrão tipo: descrição (feat, fix, ci, docs).", "Tags v1.0.0 e v1.1.0 na main.",
+    d.texto(s, 7.6, 3.75, 5.1, 2.4, ["Commits no padrão tipo: descrição (feat, fix, ci, docs).", "Tags v1.0.0 a v1.1.4 na main.",
                                      "Cada integrante abre e revisa Pull Requests."], 15, TEXTO2, espaco_depois=8, marcadores=True)
     d.notas(s, "Git (1,5 min). Explique o GitFlow e por que ele serve à disciplina: versões rastreáveis. Mostre a lista de "
-               "Pull Requests no GitHub. Cada um da dupla fala da sua participação (branches, commits e revisões).")
+               "Pull Requests no GitHub. Cada integrante fala da sua participação (branches, commits e revisões).")
 
     # 4. pipeline
     s = d.slide()

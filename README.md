@@ -15,11 +15,19 @@ Projeto final das disciplinas **Desenvolvimento Web** (Prof. Valdemir S. Silva) 
 
 ## Integrantes
 
+**Desenvolvimento Web (Grupo 2):**
+
 - Dan Ramos Marques Marangon (RA 22502303)
 - Marcelo Henrique
 - Rafael Hideki
 - Gustavo Henrique
 - Henrique de Figueiredo
+
+**Integração DevOps:**
+
+- Dan Ramos Marques Marangon (RA 22502303)
+- Kauã Oliveira
+- Rafael Hideki
 
 ## Sumário
 

@@ -1,7 +1,7 @@
 """Conteúdo compartilhado pelos documentos do Cofrelo (documentação ABNT, briefing, evidências e slides).
 
 Os textos ficam aqui uma vez só, para a documentação, os slides e o PDF de evidências dizerem a mesma coisa.
-Os dados do grupo, da dupla e os links ficam em projeto.json.
+Os dados dos dois grupos (DW e DevOps) e os links ficam em projeto.json.
 """
 
 from __future__ import annotations
@@ -26,14 +26,14 @@ def integrantes_dw() -> list[dict]:
     return [i for i in projeto()["dw"]["integrantes"] if i["nome"].strip()]
 
 
-def dupla_devops() -> list[dict]:
-    """Os dois da dupla; o segundo aparece como pendente enquanto não for informado em projeto.json."""
-    dupla = [dict(i) for i in projeto()["devops"]["dupla"]]
-    for pessoa in dupla:
+def integrantes_devops() -> list[dict]:
+    """O grupo de DevOps; um nome vazio aparece como pendente até ser preenchido em projeto.json."""
+    grupo = [dict(i) for i in projeto()["devops"]["integrantes"]]
+    for pessoa in grupo:
         if not pessoa["nome"].strip():
-            pessoa["nome"] = "[segundo integrante: preencher em docs/ferramentas/projeto.json]"
+            pessoa["nome"] = "[integrante: preencher em docs/ferramentas/projeto.json]"
             pessoa["pendente"] = True
-    return dupla
+    return grupo
 
 
 def nome_com_ra(pessoa: dict) -> str:
